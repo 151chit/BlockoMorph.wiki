@@ -6,7 +6,7 @@
 #### /blockmorph minecraft:block[properties]{nbt} (players(optional))
 * Examples:
 1. /blockmorph stone
-2. /blockmorph oak_door[opened=true]
+2. /blockmorph oak_door[open=true]
 3. /blockmorph minecraft:oak_sign{back_text:{messages:["123","","",""]}}
 4. /blockmorph somemode:super_block @a[tag=!admin]
 * This command also bypasses the restriction on the player turning while he is turned into TNT and has activated his fuse.
