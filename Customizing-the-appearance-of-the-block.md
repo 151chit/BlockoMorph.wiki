@@ -12,4 +12,4 @@
 
 ## NBT
 * NBT is additional data for a block (usually functional blocks like chests, signs, furnaces, etc.) that in most cases define the block's GUI data (like chest items, smelting timeout, jukebox record type, etc.), but sometimes it also defines the block's appearance, like with a sign.
-* **Link to additional information on NBT setup will appear later**
+* **Details on setting up block parameters related to NBT:** [NBT Editor and its usage](https://github.com/151chit/BlockoMorph/wiki/NBT-Editor)
