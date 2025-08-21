@@ -3,7 +3,7 @@
 <img width="796" height="621" alt="nbt_edit" src="https://github.com/user-attachments/assets/8d98e01d-c84d-4105-a455-1c75afc0e22c" />
 
 ### General information about the tags:
-* **NBT Tag is a tree structure of data recording** (similar to recording folders and files on a hard drive), tags that carry information, at the moment in the game there are only 2: "**String(text) tag**" and "**Number tag**"
+* **NBT(Named Binary Tag) is a tree structure of data recording** (similar to recording folders and files on a hard drive), tags that carry information, at the moment in the game there are only 2: "**String(text) tag**" and "**Number tag**"
 * A numeric tag can be:
 1. **Integer** (**blue** in gui)
 2. **Floating point**(double(**green**)/float(**yellow**)) (The difference between double and float is how much numeric data they can hold without losing value when doing math (you usually don't need to know this, you just need to find out what tag the block should have))
