@@ -11,5 +11,5 @@
 <img width="331" height="494" alt="blockstate" src="https://github.com/user-attachments/assets/a892fab8-675a-4098-903b-1e6d0ef1d960" />
 
 ## NBT
-* NBT is additional data for a block (usually functional blocks like chests, signs, furnaces, etc.) that in most cases define the block's GUI data (like chest items, smelting timeout, jukebox record type, etc.), but sometimes it also defines the block's appearance, like with a sign.
+* **NBT is additional data for a block** (usually functional blocks like chests, signs, furnaces, etc.) that in most cases define the block's GUI data (like chest items, smelting timeout, jukebox record type, etc.), but sometimes it also defines the block's appearance, like with a sign.
 * **Details on setting up block parameters related to NBT:** [NBT Editor and its usage](https://github.com/151chit/BlockoMorph/wiki/NBT-Editor)
