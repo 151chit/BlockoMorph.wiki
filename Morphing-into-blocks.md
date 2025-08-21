@@ -3,7 +3,7 @@
 # /blockmorph
 * This command allows you to turn into blocks without going through the GUI, and is available with level 2 operator rights.
 * Syntax: 
-#### /blockmorph minecraft:block[properties]{nbt} (players(optional))
+#### /blockmorph block[properties]{nbt} (players(optional))
 * Examples:
 1. /blockmorph stone
 2. /blockmorph oak_door[open=true]
