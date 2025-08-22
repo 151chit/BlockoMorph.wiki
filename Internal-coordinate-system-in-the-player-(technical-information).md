@@ -1,7 +1,7 @@
 * **The player's internal coordinate system** functions as a "**mini-world**", supporting **block placement**, **interactions** with them, **redstone mechanisms** and most block functions as if they were actually standing in the world.
 * The area available for placement is **limited to a 14x31x14 cube** along XYZ, where **0 0 0 is the player's position**.
 * To ensure this functionality, **each server player is assigned a unique id upon registration** (first login to the server), called **PlayerSection**, which contains an **XZ chunk position** , **assigned randomly** in the range from **0 to 1,875,000**.
-* **PlayerSection** chunks are located at coordinates in the world starting **from 60,000,000 to 120,000,000 blocks**, and they **do not carry blocks** in themselves, but **only serve as a "redirect" to blocks in the player** for the internal systems of Minecraft, which ensures compatibility with mod blocks, each section carries **an area of ​​32x32 blocks**.
+* **PlayerSection** chunks are located at coordinates in the world starting **from 60,000,000 to 120,000,000 blocks by X**, and they **do not carry blocks** in themselves, but **only serve as a "redirect" to blocks in the player** for the internal systems of Minecraft, which ensures compatibility with mod blocks, each section carries **an area of ​​32x32 blocks**.
 * Based on the PlayerSection assigned to the player, a **blockpos link is calculated**, pointing to a block in the player using the formula:
 1. X = 60.000.000 + PlayerSection(X) * 32 + (local block X in player coordinate system) + 15
 2. Y = 64 + (local block Y in player coordinate system)
