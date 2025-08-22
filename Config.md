@@ -23,7 +23,7 @@ _(The block size in this case is the arithmetic mean of the lengths of 3 edges o
 * _In_ - the block will be **placed in the player's internal coordinate system**, as if being fixed to it, example:
 ![placing block in player](https://github.com/user-attachments/assets/25230425-f589-4f44-8845-16d24633bf39)
 
-_Link to information about the player's internal coordinate system will appear later_
+[Information about player's internal coordinate system(Technical information that is not needed by most users)](https://github.com/151chit/BlockoMorph/wiki/Internal-coordinate-system-in-the-player-(technical-information))
 
 # /blockmorphconfig command
 * This command allows you to configure the mod configuration, including the command block, the operator level is 2.
