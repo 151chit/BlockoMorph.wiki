@@ -11,6 +11,7 @@
 4. /blockmorph somemode:super_block @a[tag=!admin]
 * This command also bypasses the restriction on the player turning while he is turned into TNT and has activated his fuse.
 # GUI
+* **You can open the GUI with the Y button.**
 * All blocks are sorted based on items tabs in the same order as in the creative inventory.
 * The search tab contains all blocks from the registry (all possible game blocks, including other mods and technical blocks)
 * All technical/unsortable blocks are automatically placed at the end of the operator tab. (blocks such as: portal to nether, floor sign version for wall, liquids, etc.)
