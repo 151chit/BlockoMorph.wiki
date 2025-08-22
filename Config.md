@@ -17,7 +17,7 @@ _(The block size in this case is the arithmetic mean of the lengths of 3 edges o
 * _Disable_ - the player will **not be able to click** on the block
 * _Vanilla_ - the player will be able to **click only on vanilla blocks** (with the prefix "minecraft:")
 * _All_ - the player will be able to **click on any blocks**
-9. Place mode - determines where blocks will be placed when a player holding a block right-clicks another player:
+9. **Place mode** - determines where blocks will be placed when a player holding a block right-clicks another player:
 * _Disable_ - nothing will happen, the **click with the block will be ignored**
 * _Out_ - the block will **try to be placed next to the player**
 * _In_ - the block will be **placed in the player's internal coordinate system**, as if being fixed to it, example:
