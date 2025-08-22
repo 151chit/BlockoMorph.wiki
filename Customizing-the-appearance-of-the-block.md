@@ -1,3 +1,4 @@
+* **You can open the GUI with the U button.**
 <img width="595" height="588" alt="block_cfg" src="https://github.com/user-attachments/assets/8f6a1e4e-54a2-41b7-8079-192666e591c4" />
 
 ## BlockState
