@@ -41,4 +41,4 @@ _Link to information about the player's internal coordinate system will appear l
 <img width="734" height="696" alt="options" src="https://github.com/user-attachments/assets/533a9ea7-759d-42c4-87f6-ca46dc3e6669" />
 
 ## File
-* You change the **contents of the file** when the server is **turned off** (if it is on, the changes will be executed and also overwritten when stopped)
+* You change the **contents of the file** when the server is **turned off** (if it is on, the changes will be ignored and also overwritten when stopped)
