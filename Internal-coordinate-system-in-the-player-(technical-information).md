@@ -11,7 +11,7 @@
 * **!!!  In case of any problems with the mod, it is recommended to delete this file /\\, then restart the server/logout and enter the single world**
 * PlayerSection is encoded into a file from 2 integer XZ values ​​into one integer value (namely Java Long), and at the moment I have not found a publicly available decoder for this type of data, for decoding you need a tool something like "Long ChunkPos Decoder"
 * To **automatically edit blocks** on a transformed player (for example, with a command block), you need to transform the player into a block, and then **read its blockpos** (this can be seen **in F3 in creative mode "Targeted Block:"**, as well **as when typing commands like /setblock, /fill**, etc.), after which it can be used for commands, for example /clone.
-<img width="480" height="320" alt="coords" src="https://github.com/user-attachments/assets/b700e262-b412-4d30-b62f-9f280ce62bd3" />
+<img width="480" height="320" alt="coords" src="https://github.com/user-attachments/assets/270cb647-33ae-44bf-bc53-738a4b8d2abf" />
 
 * The state "**Whether the player is transformed**" is determined by the **central block at 0 0 0**, namely, **if it is air, then the player will be a human** regardless of the state of other blocks in the coordinate system.
 * **When doing /blockmorph or morphing from GUI, all blocks in the internal system will be deleted.**
