@@ -4,11 +4,14 @@
 * This command allows you to turn into blocks without going through the GUI, and is available with level 2 operator rights.
 * Syntax: 
 #### /blockmorph block[properties]{nbt} (players(optional))
+#### /blockmorph blockpos (players(optional))
 * Examples:
 1. /blockmorph stone
 2. /blockmorph oak_door[open=true]
 3. /blockmorph minecraft:oak_sign{back_text:{messages:["123","","",""]}}
 4. /blockmorph somemode:super_block @a[tag=!admin]
+5. /blockmorph ~ ~-1 ~ 
+6. /blockmorph 34 64 5 @p
 * This command also bypasses the restriction on the player turning while he is turned into TNT and has activated his fuse.
 # GUI
 * **You can open the GUI with the Y button.**
