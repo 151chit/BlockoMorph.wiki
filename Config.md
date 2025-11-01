@@ -28,6 +28,9 @@ _(The block size in this case is the arithmetic mean of the lengths of 3 edges o
 * _Melee_ - when you hit a block, the **vanilla PvP system is triggered**, just like when fighting a monster
 * _Projectiles_ - the block can **only be damaged by projectiles**, the reaction to a hand strike is the same as when _Disabled_
 * _Full_pvp_ - **combination** of _Melee_ and _Projectiles_ modes
+11. **Entity Inside** - Determines whether **block effects** will be applied when **players enter it**, such as slowing down webs, teleportation from portals, etc.
+12. **Liquids In Blocks** - Determines whether the physics will be processed and the texture of the liquid **part of the FluidState block** will be rendered, i.e., for example, waterlogged, possibly lavalogged, and the like.(Disabled by default)
+13. **Block Client Particles** - Determines whether **client-side block particles**, such as portal howls or fire and crackling sounds from a furnace, will be displayed
 
 [Information about player's internal coordinate system(Technical information that is not needed by most users)](https://github.com/151chit/BlockoMorph/wiki/Internal-coordinate-system-in-the-player-(technical-information))
 
