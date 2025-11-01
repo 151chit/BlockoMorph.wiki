@@ -22,6 +22,12 @@ _(The block size in this case is the arithmetic mean of the lengths of 3 edges o
 * _Out_ - the block will **try to be placed next to the player**
 * _In_ - the block will be **placed in the player's internal coordinate system**, as if being fixed to it, example:
 ![placing block in player](https://github.com/user-attachments/assets/25230425-f589-4f44-8845-16d24633bf39)
+10. **Hit Reaction** - Determines the reaction of the "block player" to a hit on him:
+* _Disable_ - the **block deflects the blow**, the hand bounces back, like in Adventure Mode
+* _Braking_ - **standard reaction** to impacts on a block, block cracking
+* _Melee_ - when you hit a block, the **vanilla PvP system is triggered**, just like when fighting a monster
+* _Projectiles_ - the block can **only be damaged by projectiles**, the reaction to a hand strike is the same as when _Disabled_
+* _Full_pvp_ - **combination** of _Melee_ and _Projectiles_ modes
 
 [Information about player's internal coordinate system(Technical information that is not needed by most users)](https://github.com/151chit/BlockoMorph/wiki/Internal-coordinate-system-in-the-player-(technical-information))
 
